@@ -27,6 +27,7 @@ Students pay a fixed mess advance at the start of the semester but receive no co
 - Selection and credit deduction occur atomically. Concurrent and duplicate requests must not cause incorrect balances or double charges.
 - Cancellation before the cutoff reverses the original charge exactly once. After the cutoff, selections are final.
 - Unused prepaid credits can carry forward to the next semester.
+- Reject meal selections when the student has insufficient credits.
 
 ## AI Agent
 Understand student meal preferences, retrieve upcoming menus and credit balances through APIs, and reserve or cancel meals only after explicit confirmation.
